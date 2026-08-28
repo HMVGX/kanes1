@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KANE Educación · E-Learning con Inteligencia Artificial para Instituciones</title>
+    <meta name="description" content="KANE Educación ayuda a universidades y escuelas a modernizar su enseñanza: panel simple, marca personalizada, evaluaciones con IA y reportes en tiempo real." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/kanes-main.css" />
+  <link href="/assets/css/kanes-main.css" rel="stylesheet"></head>
+
+  <body data-landing="kanes">
+    <!-- ========================================================== -->
+    <!-- HEADER                                                    -->
+    <!-- ========================================================== -->
+    <header
+      id="site-header"
+      class="site-header"
+      data-landing-theme="dark"
+      data-header-state="clear"
+    >
+      <div class="site-header__inner">
+        <a class="site-header__brand" href="#hero" aria-label="KANE Educación - ir al inicio">
+          <img
+            class="site-header__logo site-header__logo--color"
+            src="./assets/images/KANE_logo.png"
+            alt="Logo KANE Educación"
+          />
+          <img
+            class="site-header__logo site-header__logo--white"
+            src="./assets/images/KANE_logo.png"
+            alt="Logo KANE Educación blanco"
+            aria-hidden="true"
+          />
+        </a>
+
+        <button
+          id="kanes-mobile-toggle"
+          type="button"
+          class="site-header__toggle"
+          aria-expanded="false"
+          aria-controls="site-header-nav"
+          aria-label="Abrir y cerrar menú de navegación"
+        >
+          <span></span>
+        </button>
+
+        <nav id="site-header-nav" class="site-header__nav" aria-label="Navegación principal">
+          <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#funciones">Funciones</a></li>
+            <li><a href="#como-funciona">¿Cómo funciona?</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <a
+          class="btn btn--cta-primary site-header__cta"
+          href="#contacto-demo"
+          data-open-schedule-demo
+        >
+          Quiero una demo gratuita KANE Educación
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ========================================================== -->
+      <!-- 01 · HERO                                                 -->
+      <!-- ========================================================== -->
+      <section
+        id="hero"
+        class="section fwh-section section--hero section--kanes-palette"
+        data-theme="dark"
+        data-section-order="1"
+        data-section-index="01"
+        data-section-code="KANES · AULA 01"
+      >
+        <div class="section-background">
+          <div class="section-background-solid"></div>
+          <div
+            class="section-background-image section-background-image--hero"
+            style="background-image: url('./assets/images/teenager-and-android-working-together-on-laptop.jpg');"
+            aria-hidden="true"
+          ></div>
+          <div class="section-background-overlay-kanes" aria-hidden="true"></div>
+          <div class="section-background-rule"></div>
+          <div class="section-background-ai-graph" aria-hidden="true">
+            <span class="ai-node ai-node--1"></span>
+            <span class="ai-node ai-node--2"></span>
+            <span class="ai-node ai-node--3"></span>
+            <svg class="ai-connector" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M12 22 C 30 10, 40 50, 62 38 S 92 70, 94 78" fill="none" stroke="url(#kanesLine)" stroke-width="0.6" />
+              <defs>
+                <linearGradient id="kanesLine" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#da4f8c" stop-opacity="0.45" />
+                  <stop offset="50%" stop-color="#a11e69" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="#630550" stop-opacity="0.30" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="section-background-chalkboard" aria-hidden="true"></div>
+          <div class="section-background-ai-glow" aria-hidden="true"></div>
+          <div class="section-background-signature" data-section-code="KANES · AULA 01" aria-hidden="true"></div>
+        </div>
+
+        <div class="section-inner hero__grid">
+          <div class="hero__copy-stack" data-animate="stagger-up">
+            <h1 class="hero__title" data-animate="split-lines">
+              Tu institución enseña. De lo técnico, nos encargamos nosotros.
+            </h1>
+
+            <div class="hero__panel">
+              <p class="hero__body">
+                KANE es una plataforma de e-learning impulsada con Inteligencia Artificial, lista para tu institución.
+              </p>
+              <p class="hero__body hero__body--sub">
+                Genera tus cursos, administra a tus estudiantes, crea evaluaciones con IA y mide resultados en tiempo real.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--cta-primary" href="#contacto-demo" data-open-schedule-demo>
+                  Quiero una demo gratuita
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__clips" aria-hidden="true">
+            <div class="hero__clip-media" data-animate="scale-in">
+              <div
+                class="hero__clip-media-inner"
+                style="background-image: url('./assets/images/teen-and-humanoid-robot-work-on-laptop.jpg');"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================== -->
+      <!-- 02 · BENEFICIOS (2 columnas texto)                        -->
+      <!-- ========================================================== -->
+      <section
+        id="beneficios"
+        class="section fwh-section section--beneficios section--kanes-palette"
+        data-theme="light"
+        data-section-order="2"
+        data-section-index="02"
+        data-section-code="KANES · AULA 02"
+      >
+        <div class="section-background">
+          <div class="section-background-solid"></div>
+          <div class="section-background-rule"></div>
+          <div class="section-background-polygon-soft" aria-hidden="true"></div>
+          <div class="section-background-ai-graph" aria-hidden="true">
+            <span class="ai-node ai-node--1"></span>
+            <span class="ai-node ai-node--2"></span>
+            <span class="ai-node ai-node--3"></span>
+          </div>
+          <div class="section-background-chalkboard" aria-hidden="true"></div>
+          <div class="section-background-ai-glow" aria-hidden="true"></div>
+          <div class="section-background-signature" data-section-code="KANES · AULA 02" aria-hidden="true"></div>
+        </div>
+
+        <div class="section-inner section-beneficios__grid">
+          <h2 class="section-title section-title--center" data-animate="fade-up">
+            TODO LO QUE NECESITAS PARA ENSEÑAR. SIN COMPLICACIONES.
+          </h2>
+
+          <div class="beneficios-2col" data-animate="stagger-up">
+            <article class="benefit-card">
+              <h3 class="benefit-card__title">Tu equipo académico, otra vez enseñando.</h3>
+              <p class="benefit-card__text">
+                Nosotros nos encargamos de la configuración técnica, para que tus coordinadores dediquen su
+                tiempo a lo que mejor saben hacer.
+              </p>
+              <div class="benefit-card__clip" aria-hidden="true"></div>
+            </article>
+
+            <article class="benefit-card">
+              <h3 class="benefit-card__title">Un ambiente, todo incluido</h3>
+              <p class="benefit-card__text">
+                Herramientas de documentos y diapositivas para generar tu curso, agenda, videollamadas
+                y evaluaciones con inteligencia artificial, sin licenciamientos extra.
+              </p>
+              <div class="benefit-card__clip" aria-hidden="true"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================== -->
+      <!-- 03 · FUNCIONES · TABLA 2 COL 6 FILAS (dark overlay)      -->
+      <!-- ========================================================== -->
+      <section
+        id="funciones"
+        class="section fwh-section section--funciones section--kanes-palette"
+        data-theme="dark"
+        data-section-order="3"
+        data-section-index="03"
+        data-section-code="KANES · AULA 03"
+      >
+        <div class="section-background">
+          <div class="section-background-solid"></div>
+          <div
+            class="section-background-image section-background-image--dark"
+            style="background-image: url('./assets/images/learning-with-ai-hands-on-laptop-keyboard.jpg');"
+            aria-hidden="true"
+          ></div>
+          <div class="section-background-overlay-kanes" aria-hidden="true"></div>
+          <div class="section-background-rule"></div>
+          <div class="section-background-ai-glow" aria-hidden="true"></div>
+          <div class="section-background-signature" data-section-code="KANES · AULA 03" aria-hidden="true"></div>
+        </div>
+
+        <div class="section-inner">
+          <h2 class="section-title section-title--light section-title--center" data-animate="fade-up">
+            Plataforma educativa completa. IA integrada.
+          </h2>
+
+          <div class="table-funciones-wrapper" data-animate="stagger-up">
+            <table class="table-funciones">
+              <thead>
+                <tr>
+                  <th>Función</th>
+                  <th>Beneficio para tu institución</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Panel de administración simple</td>
+                  <td>Lanza un curso en horas, no semanas, sin depender de un equipo de TI.</td>
+                </tr>
+                <tr>
+                  <td>Marca personalizada (logo y colores)</td>
+                  <td>Tus estudiantes ven la identidad de tu institución, no "otra plataforma genérica".</td>
+                </tr>
+                <tr>
+                  <td>Reportes de avance y finalización</td>
+                  <td>Sabes exactamente quién está aprendiendo y quién se está quedando atrás.</td>
+                </tr>
+                <tr>
+                  <td>Todas tus herramientas necesarias sin licenciamiento</td>
+                  <td>
+                    Usa calendario, agenda, videollamada, programa de diapositivas y documentos sin pagar
+                    licenciamientos extra.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Evaluaciones con Inteligencia Artificial</td>
+                  <td>Evalúa realmente el conocimiento de los estudiantes con preguntas abiertas.</td>
+                </tr>
+                <tr>
+                  <td>Retroalimentación instantánea</td>
+                  <td>
+                    La IA con tu base de conocimientos evalúa las respuestas al momento, mejorando la
+                    experiencia de aprendizaje.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================== -->
+      <!-- 04 · ¿CÓMO FUNCIONA? · 3 STEPS                           -->
+      <!-- ========================================================== -->
+      <section
+        id="como-funciona"
+        class="section fwh-section section--how section--kanes-palette"
+        data-theme="light"
+        data-section-order="4"
+        data-section-index="04"
+        data-section-code="KANES · AULA 04"
+      >
+        <div class="section-background">
+          <div class="section-background-solid"></div>
+          <div class="section-background-rule"></div>
+          <div class="section-background-polygon-soft" aria-hidden="true"></div>
+          <div class="section-background-ai-graph" aria-hidden="true">
+            <span class="ai-node ai-node--1"></span>
+            <span class="ai-node ai-node--2"></span>
+            <span class="ai-node ai-node--3"></span>
+          </div>
+          <div class="section-background-ai-glow" aria-hidden="true"></div>
+          <div class="section-background-signature" data-section-code="KANES · AULA 04" aria-hidden="true"></div>
+        </div>
+
+        <div class="section-inner">
+          <h2 class="section-title section-title--center" data-animate="fade-up">
+            ¿Cómo funciona?
+          </h2>
+
+          <ul class="how-steps" data-animate="stagger-up">
+            <li class="how-step">
+              <div class="how-step__index"><span>01</span></div>
+              <div class="how-step__body">
+                <p class="how-step__action">Agenda una demo</p>
+                <p class="how-step__text">
+                  Reunión de 20 minutos con nuestro equipo para mostrarle la plataforma adaptada a su facultad o programa.
+                </p>
+              </div>
+              <div class="how-step__clip" aria-hidden="true"></div>
+            </li>
+
+            <li class="how-step">
+              <div class="how-step__index"><span>02</span></div>
+              <div class="how-step__body">
+                <p class="how-step__action">Lanza un piloto</p>
+                <p class="how-step__text">
+                  Piloto con una facultad o programa específico de 1 a 2 meses. Migramos contenido y capacitamos a su personal.
+                </p>
+              </div>
+              <div class="how-step__clip" aria-hidden="true"></div>
+            </li>
+
+            <li class="how-step how-step--last">
+              <div class="how-step__index"><span>03</span></div>
+              <div class="how-step__body">
+                <p class="how-step__action">Escala institucional</p>
+                <p class="how-step__text">
+                  Expansión a toda la institución con soporte dedicado, migración asistida y gestor de cuenta.
+                </p>
+              </div>
+              <div class="how-step__clip" aria-hidden="true"></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ========================================================== -->
+      <!-- 05 · PLANES · 3 CARDS + ENTERPRISE BAND                 -->
+      <!-- ========================================================== -->
+      <section
+        id="planes"
+        class="section fwh-section section--planes section--kanes-palette"
+        data-theme="light"
+        data-section-order="5"
+        data-section-index="05"
+        data-section-code="KANES · AULA 05"
+      >
+        <div class="section-background">
+          <div class="section-background-solid"></div>
+          <div
+            class="section-background-image section-background-image--soft"
+            style="background-image: url('./assets/images/the-future-of-office-automation.jpg');"
+            aria-hidden="true"
+          ></div>
+          <div class="section-background-overlay-light" aria-hidden="true"></div>
+          <div class="section-background-rule"></div>
+          <div class="section-background-polygon-soft" aria-hidden="true"></div>
+          <div class="section-background-ai-glow" aria-hidden="true"></div>
+          <div class="section-background-signature" data-section-code="KANES · AULA 05" aria-hidden="true"></div>
+        </div>
+
+        <div class="section-inner">
+          <h2 class="section-title section-title--center" data-animate="fade-up">
+            Planes KANE Educación
+          </h2>
+
+          <div class="plans-3cards" data-animate="stagger-up">
+            <li class="plan-card plan-card--piloto">
+              <div class="plan-card__corner" aria-hidden="true"></div>
+              <h3 class="plan-card__title">KANE Piloto</h3>
+              <p class="plan-card__sub">Ideal para iniciar con un programa académico</p>
+              <p class="plan-card__users">Hasta 150 estudiantes · Hasta 5 cursos activos</p>
+              <p class="plan-card__price">$2,199 <span>MXN / mes</span></p>
+              <ul class="plan-card__features">
+                <li>1 administrador</li>
+                <li>Soporte estándar</li>
+                <li>Reportes básicos</li>
+                <li>App móvil</li>
+                <li>Retroalimentación instantánea con IA</li>
+              </ul>
+              <a class="btn btn--cta-primary plan-card__cta" href="#contacto-demo" data-open-schedule-demo>
+                Empezar ahora
+              </a>
+              <div class="plan-card__clip-1" aria-hidden="true"></div>
+              <div class="plan-card__clip-2" aria-hidden="true"></div>
+            </li>
+
+            <li class="plan-card plan-card--featured">
+              <p class="plan-card__badge">Plan ideal para universidades</p>
+              <div class="plan-card__corner" aria-hidden="true"></div>
+              <h3 class="plan-card__title">KANE Institución</h3>
+              <p class="plan-card__sub">Ideal para programas múltiples o facultades completas</p>
+              <p class="plan-card__users">Hasta 750 estudiantes · Cursos ilimitados</p>
+              <p class="plan-card__price">$4,950 <span>MXN / mes</span></p>
+              <ul class="plan-card__features">
+                <li>Administradores ilimitados</li>
+                <li>Marca personalizada (logo y colores)</li>
+                <li>Reportes avanzados</li>
+                <li>Videollamadas integradas</li>
+                <li>Agenda integrada</li>
+                <li>Programa de diapositivas</li>
+                <li>Editor de texto</li>
+              </ul>
+              <a class="btn btn--cta-primary plan-card__cta" href="#contacto-demo" data-open-schedule-demo>
+                Agendar demo
+              </a>
+              <div class="plan-card__clip-1" aria-hidden="true"></div>
+              <div class="plan-card__clip-2" aria-hidden="true"></div>
+            </li>
+
+            <li class="plan-card plan-card--multicampus">
+              <div class="plan-card__corner" aria-hidden="true"></div>
+              <h3 class="plan-card__title">KANE Multi-Campus</h3>
+              <p class="plan-card__sub">Ideal para sistemas universitarios multi-sede</p>
+              <p class="plan-card__users">Hasta 3,000 estudiantes · Sub-portales por facultad/sede</p>
+              <p class="plan-card__price">$13,599 <span>MXN / mes</span></p>
+              <ul class="plan-card__features">
+                <li>Sub-portales por facultad/sede</li>
+                <li>API abierta</li>
+                <li>Gestor de cuenta dedicado</li>
+                <li>SLA de soporte</li>
+              </ul>
+              <a class="btn btn--cta-primary plan-card__cta" href="#contacto-demo" data-open-schedule-demo>
+                Agendar demo
+              </a>
+              <div class="plan-card__clip-1" aria-hidden="true"></div>
+              <div class="plan-card__clip-2" aria-hidden="true"></div>
+            </li>
+          </div>
+
+          <div class="enterprise-band" data-animate="fade-up">
+            <div class="enterprise-band__col1">
+              <h3 class="enterprise-band__title">KANE Enterprise</h3>
+            </div>
+            <div class="enterprise-band__col2">
+              <p class="enterprise-band__headline">Más de 3,000 estudiantes</p>
+              <ul class="enterprise-band__list">
+                <li>Integraciones a medida</li>
+                <li>Migración de datos asistida</li>
+                <li>Gestor de cuenta senior</li>
+              </ul>
+              <a class="btn btn--cta-ghost enterprise-band__cta" href="#contacto">
+                Contactar a ventas
+              </a>
+            </div>
+          </div>
+
+          <div class="plans-final-cta" data-animate="fade-up">
+            <h3 class="plans-final-cta__title">
+              ¡Dale a tus estudiantes el poder de la Inteligencia Artificial!
+            </h3>
+            <a class="btn btn--cta-primary" href="#contacto-demo" data-open-schedule-demo>
+              Agenda una demo ahora
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================== -->
+      <!-- 06 · CONTACTO · 2COL + FORM INLINE 5 CAMPOS             -->
+      <!-- ========================================================== -->
+      <section
+        id="contacto"
+        class="section fwh-section section--contact section--kanes-palette"
+        data-theme="dark"
+        data-section-order="6"
+        data-section-index="06"
+        data-section-code="KANES · AULA 06"
+      >
+        <div class="section-background">
+          <div class="section-background-solid"></div>
+          <div
+            class="section-background-image section-background-image--dark"
+            style="background-image: url('./assets/images/teen-and-humanoid-robot-work-on-laptop.jpg');"
+            aria-hidden="true"
+          ></div>
+          <div class="section-background-overlay-kanes" aria-hidden="true"></div>
+          <div class="section-background-rule"></div>
+          <div class="section-background-ai-glow" aria-hidden="true"></div>
+          <div class="section-background-signature" data-section-code="KANES · AULA 06" aria-hidden="true"></div>
+        </div>
+
+        <div class="section-inner section-contact__grid">
+          <div class="section-contact__copy">
+            <h2 class="section-title section-title--light" data-animate="fade-up">
+              ¿Listo para modernizar cómo tu institución enseña?
+            </h2>
+            <p class="section-contact__lead" data-animate="fade-up">
+              Agenda tu demo gratuita. Sin compromiso. Sin tarjeta de crédito.
+            </p>
+            <a
+              class="btn btn--cta-primary section-contact__inline-cta"
+              href="#contacto-demo"
+              data-open-schedule-demo
+              data-animate="fade-up"
+            >
+              Agenda tu demo gratuita KANE Educación
+            </a>
+          </div>
+
+          <form id="kanes-contact-form" class="section-contact__form" data-animate="stagger-up" novalidate>
+            <p class="section-contact__form-title">Solicita información</p>
+            <label class="field field--text">
+              <span>Nombre completo</span>
+              <input name="nombre_completo" type="text" autocomplete="name" required />
+            </label>
+            <label class="field field--email">
+              <span>Correo electrónico</span>
+              <input name="email" type="email" autocomplete="email" required />
+            </label>
+            <label class="field field--tel">
+              <span>Número de teléfono</span>
+              <input name="telefono" type="tel" autocomplete="tel" />
+            </label>
+            <label class="field field--text">
+              <span>Asunto</span>
+              <input name="asunto" type="text" />
+            </label>
+            <label class="field field--textarea">
+              <span>Tu mensaje</span>
+              <textarea name="mensaje" rows="4"></textarea>
+            </label>
+            <button class="btn btn--cta-primary section-contact__submit" type="submit">
+              Enviar solicitud
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================================== -->
+    <!-- FOOTER · 3 COLUMNAS (KANE · NAV · ITC)                   -->
+    <!-- ========================================================== -->
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__row site-footer__row--main">
+          <div class="site-footer__col site-footer__col--kane">
+            <div class="site-footer__col-clip site-footer__col-clip--kane">
+              <img
+                class="site-footer__logo site-footer__logo--kane"
+                src="./assets/images/KANE_logo.png"
+                alt="Logo KANE Educación pie de página"
+              />
+            </div>
+          </div>
+
+          <div class="site-footer__col site-footer__col--nav">
+            <div class="site-footer__col-sep" aria-hidden="true"></div>
+            <p class="site-footer__col-title">Navegación</p>
+            <ul class="site-footer__nav-list">
+              <li><a href="#hero">Inicio</a></li>
+              <li><a href="#beneficios">Beneficios</a></li>
+              <li><a href="#funciones">Funciones</a></li>
+              <li><a href="#como-funciona">¿Cómo funciona?</a></li>
+              <li><a href="#planes">Planes</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__col site-footer__col--products">
+            <div class="site-footer__col-sep" aria-hidden="true"></div>
+            <p class="site-footer__col-title">Otros productos</p>
+            <ul class="site-footer__nav-list">
+              <li><a href="#" data-product-link>KANE</a></li>
+              <li><a href="#" data-product-link>KANE Negocios</a></li>
+              <li><a href="#" data-product-link>Gestión Documental</a></li>
+              <li><a href="#" data-product-link>RADISS</a></li>
+              <li><a href="#" data-product-link>Hotware</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__col site-footer__col--itc">
+            <div class="site-footer__col-clip site-footer__col-clip--itc">
+              <img
+                class="site-footer__logo site-footer__logo--itc"
+                src="./assets/images/logo-itc-white.png"
+                alt="Logo ITComplements"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="site-footer__row site-footer__row--legal">
+          <p class="site-footer__copyright">
+            © <span id="kanes-copyright-year">2026</span> KANE Educación · ITComplements. Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========================================================== -->
+    <!-- POPUP MODAL · AGENDAR DEMO KANE ESCUELAS                  -->
+    <!-- ========================================================== -->
+    <dialog id="kanes-schedule-modal" class="schedule-modal" aria-labelledby="kanes-schedule-title">
+      <div class="schedule-modal__outer">
+        <form id="kanes-schedule-form" class="schedule-modal__form" method="dialog" novalidate>
+          <button
+            class="schedule-modal__close"
+            type="button"
+            aria-label="Cerrar formulario de agendar demostración"
+            data-close-modal
+          >
+            <span></span>
+          </button>
+
+          <h2 id="kanes-schedule-title" class="schedule-modal__title">
+            Formulario para agendar demo KANE Educación
+          </h2>
+
+          <div class="schedule-modal__grid">
+            <label class="field field--text">
+              <span>Nombre de la institución</span>
+              <input name="institucion" type="text" required />
+            </label>
+            <label class="field field--text">
+              <span>Nombre</span>
+              <input name="nombre" type="text" autocomplete="given-name" required />
+            </label>
+            <label class="field field--text">
+              <span>Primer apellido</span>
+              <input name="primer_apellido" type="text" autocomplete="family-name" required />
+            </label>
+            <label class="field field--text">
+              <span>Segundo apellido</span>
+              <input name="segundo_apellido" type="text" autocomplete="family-name" />
+            </label>
+            <label class="field field--email">
+              <span>Correo electrónico</span>
+              <input name="email" type="email" autocomplete="email" required />
+            </label>
+            <label class="field field--tel">
+              <span>Número de teléfono</span>
+              <input name="telefono" type="tel" autocomplete="tel" required />
+            </label>
+            <label class="field field--textarea field--full">
+              <span>Tu mensaje</span>
+              <textarea name="mensaje" rows="4"></textarea>
+            </label>
+          </div>
+
+          <button class="btn btn--cta-primary schedule-modal__submit" type="submit">
+            Agenda tu demo KANE Educación
+          </button>
+        </form>
+      </div>
+    </dialog>
+
+    <script type="module" src="./assets/js/kanes-main.js"></script>
+  <script defer src="./assets/js/kanes-271.js"></script><script defer src="./assets/js/kanes-main.js"></script></body>
+</html>
